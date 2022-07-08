@@ -10,6 +10,7 @@
 - elem : 가장 작은 단위의 컴포넌트 (button, input 등)
 - image : 이미지 파일
 - redux : config module folder
+- public : Images
 
 ### Components
 - Components 폴더 구조
