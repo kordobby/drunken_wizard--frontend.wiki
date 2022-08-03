@@ -66,11 +66,11 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 ```javascript
 ...
  <LogLogo
-              top={5.729}
-              bottom={4.6875}
-              alt="logo"
-              rel="preload"
-            ></LogLogo>
+   top={5.729}
+   bottom={4.6875}
+   alt="logo"
+   rel="preload"
+ ></LogLogo>
 ...
 ```
  
