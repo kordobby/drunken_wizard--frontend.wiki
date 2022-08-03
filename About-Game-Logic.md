@@ -19,7 +19,7 @@ ex) const [status, setStatus] = useState("")
 3) 턴을 구분지어주는 소켓 메세지 타입을 수신했을 때 해당 타입에 따라 status 를 변경시키고, status가 변경되었을 때 그 값에 따른 함수를 콜 함 <br/>
 4) status 에 따른 함수들은 switch-case 구문을 통해 작성하고 useEffect 안에 담아주고 dependency 를 status로 지정
 
-[상세페이지 가기](https://github.com/kordobby/drunken_wizard--frontend/blob/main/src/pages/Ingame.tsx)
+[👉 상세페이지 가기](https://github.com/kordobby/drunken_wizard--frontend/blob/main/src/pages/Ingame.tsx)
 
 ## 🔥 게임로직 구현 간 했던 고민 [2]
 - 턴 컨트롤러를 만들고나니 같은 페이지에 있는 유저들이 각각이 다른 액션을 취해야함을 확인함
@@ -42,5 +42,6 @@ ex) const [status, setStatus] = useState("")
 ![Group 118](https://user-images.githubusercontent.com/103180355/182584395-3618c1b5-d524-4c13-bdb6-8cc596119eb5.png)
 
 ## 📌 완성된 게임로직!
+[👉 상세페이지 가기](https://www.figma.com/file/QFEzEQR8l0Z8BaOhi6Kls4/Untitled?node-id=0%3A1)
 ![gameLogic](https://user-images.githubusercontent.com/103180355/182584590-ce4d099d-7c04-4162-b9df-4ee469ea3c85.png)
 
