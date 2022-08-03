@@ -5,7 +5,7 @@
 ![로더블 적용전](https://user-images.githubusercontent.com/105061868/182553453-fbd48fde-f660-4772-9479-bc7729ec5b95.png)
 ***
 &nbsp;
-### 1. 이미지 최소화
+### 1⃣. 이미지 최소화
 - background 이미지를 넣은 후 화면 렌더링이 눈에 띄게 느려진 걸 확인 
   - 체크 해보니 용량이 특출나게 큰 파일이 존재한다는 걸 확인
 
@@ -29,7 +29,7 @@ const Ingame = loadable(() => import("./pages/Ingame"));
 [상세페이지 가기](https://github.com/kordobby/drunken_wizard--frontend/blob/main/src/App.tsx)
 &nbsp;
 &nbsp;
-### ▶ loadable, 이미지 최소화 적용 후
+### 👍 loadable, 이미지 최소화 적용 후 👍
 ![로더블 적용후](https://user-images.githubusercontent.com/105061868/182557699-1775a2be-be6b-4635-bd2f-162ce3677f89.png)
 ***
 &nbsp;
@@ -37,7 +37,7 @@ const Ingame = loadable(() => import("./pages/Ingame"));
 ## 접근성, 권장사항 개선 필요 
 &nbsp;
 &nbsp;
-### 1. react-helmet 적용
+### 1⃣. react-helmet 적용
 ```javascript
 import { Helmet, HelmetProvider } from "react-helmet-async";
 ...
@@ -65,13 +65,13 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 ...
 ```
  
-### ▶ 접근성, 권장사항 개선 후
+### 👍 접근성, 권장사항 개선 후 👍
 ![adddd](https://user-images.githubusercontent.com/105061868/182559726-c8067b5a-d9d9-464f-ad2c-302c2008c3b9.png)
 
 ***
 # ▶ 이론 정리 ◀
  
-## Code Spitting 이란 ?
+## ❗Code Spitting 이란 ?
 ---
 앱의 규모가 커짐에 따라 Bundling 되어 제공되는 파일의 사이즈도 커지게 됨으로써 앱의 로딩 속도가 느려지게 된다.
 이러한 문제를 해결하기 위해 Code Splitting을 적용하여 현재 필요한 모듈만 로딩(lazy-load) 되도록 하여 성능을 향상시킬 수 있다.
