@@ -5,9 +5,9 @@
 ---
 
 ### 🔎 문제 접근 🔎
-- 1. onChange 때문에 과다 요청이 가는 상황인 것 같아 useCallback 을 사용해서 해결 시도!
+- 1.onChange 때문에 과다 요청이 가는 상황인 것 같아 useCallback 을 사용해서 해결 시도!
    -  useCallback의 dependency에 여러 값을 넣으면서 시험해봤으나 실패.
-- 2. dependency에 useState를 사용 해서 채팅 시 변하는 값을 넣어 봤으나 실패.
+- 2.dependency에 useState를 사용 해서 채팅 시 변하는 값을 넣어 봤으나 실패.
 
 - ▶ useCallback 말고 다른 방법은 없을까 고민, input chage event 에서 글자 하나를 칠 때마다  과다 요청이 가는 오류가 발생 한다는 점에서 생각을 바꿔서 useRef사용 해보자! 라는 생각에 도달. 
 ---
