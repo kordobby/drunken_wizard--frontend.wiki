@@ -1,11 +1,11 @@
 # Code Spitting
 
-## 코드 Spitting을 통한 성능 개선 필요 
+##❗ 코드 Spitting을 통한 성능 개선 필요 ❗
 
 ![로더블 적용전](https://user-images.githubusercontent.com/105061868/182553453-fbd48fde-f660-4772-9479-bc7729ec5b95.png)
 ***
 &nbsp;
-### 1⃣. 이미지 최소화
+### 1. 이미지 최소화
 - background 이미지를 넣은 후 화면 렌더링이 눈에 띄게 느려진 걸 확인 
   - 체크 해보니 용량이 특출나게 큰 파일이 존재한다는 걸 확인
 
@@ -34,10 +34,10 @@ const Ingame = loadable(() => import("./pages/Ingame"));
 ***
 &nbsp;
 &nbsp;
-## 접근성, 권장사항 개선 필요 
+## ❗ 접근성, 권장사항 개선 필요 ❗
 &nbsp;
 &nbsp;
-### 1⃣. react-helmet 적용
+### 1. react-helmet 적용
 ```javascript
 import { Helmet, HelmetProvider } from "react-helmet-async";
 ...
@@ -85,5 +85,5 @@ React에서 Code Splitting을 적용하기 위해서는 React 16.6.0+버전을 �
 ###★ React.lazy VS Lodable
 ![image](https://user-images.githubusercontent.com/105061868/182562232-23605b88-a2d4-4e07-b185-d05d1277b42e.png)
 ***
-▶ 참고 문헌
+📄 참고 문헌
 [(React) code spitting을 이용하여 파일 최적화 하기](https://gloriajun.github.io/frontend/2019/04/11/react-code-splitting.html)
