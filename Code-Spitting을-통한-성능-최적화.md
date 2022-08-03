@@ -85,5 +85,5 @@ React에서 Code Splitting을 적용하기 위해서는 React 16.6.0+버전을 �
 ###★ React.lazy VS Lodable
 ![image](https://user-images.githubusercontent.com/105061868/182562232-23605b88-a2d4-4e07-b185-d05d1277b42e.png)
 ***
-###▶ 참고 문헌
+▶ 참고 문헌
 [(React) code spitting을 이용하여 파일 최적화 하기](https://gloriajun.github.io/frontend/2019/04/11/react-code-splitting.html)
