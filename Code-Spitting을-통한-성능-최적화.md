@@ -1,6 +1,6 @@
 # Code Spitting
 
-##❗ 코드 Spitting을 통한 성능 개선 필요 ❗
+## ❗ 코드 Spitting을 통한 성능 개선 필요 ❗
 
 ![로더블 적용전](https://user-images.githubusercontent.com/105061868/182553453-fbd48fde-f660-4772-9479-bc7729ec5b95.png)
 ***
