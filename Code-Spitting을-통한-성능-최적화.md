@@ -76,13 +76,12 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 앱의 규모가 커짐에 따라 Bundling 되어 제공되는 파일의 사이즈도 커지게 됨으로써 앱의 로딩 속도가 느려지게 된다.
 이러한 문제를 해결하기 위해 Code Splitting을 적용하여 현재 필요한 모듈만 로딩(lazy-load) 되도록 하여 성능을 향상시킬 수 있다.
 ![image](https://user-images.githubusercontent.com/105061868/182561453-4c2ff343-2d9c-456b-93d9-e9f6dceaf70c.png)
- 
- 
-###★ Code Splitting in React 
+&nbsp;
+### ★ Code Splitting in React 
 React에서 Code Splitting을 적용하기 위해서는 React 16.6.0+버전을 사용하는 경우 React.lazy 또는 Loadable Component를 사용할 수 있다.
- 
- 
-###★ React.lazy VS Lodable
+&nbsp;
+&nbsp;
+### ★ React.lazy VS Lodable
 ![image](https://user-images.githubusercontent.com/105061868/182562232-23605b88-a2d4-4e07-b185-d05d1277b42e.png)
 ***
 📄 참고 문헌
