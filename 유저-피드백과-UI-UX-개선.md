@@ -17,6 +17,16 @@
 
 ## 📑 2차 피드백 결과
 ![image](https://user-images.githubusercontent.com/105061868/183280823-15b60f5f-3b4a-4be6-a1e9-7df5b2624333.png)
-
+![image](https://user-images.githubusercontent.com/105061868/183280898-68616d52-8ac2-4e24-8f70-7648485eda13.png)
 
 ### 🔄 개선 사항 - 카드 돋보기 기능 추가
+![image](https://user-images.githubusercontent.com/105061868/183280911-682faa48-5bb8-470b-a78f-5dbb96a1aa5e.png)
+&nbsp
+↓↓↓
+![image](https://user-images.githubusercontent.com/105061868/183280917-27cc2194-7055-44fe-ad81-05e336ceb766.png)
+
+### 🔄 개선 사항 - 스탯 아이콘 구분 가능하도록 색상 추가
+![image](https://user-images.githubusercontent.com/105061868/183280948-cf6825da-d1f1-4526-bd5f-8918d98f512a.png)
+&nbsp
+↓↓↓
+![image](https://user-images.githubusercontent.com/105061868/183281001-68e0c23c-6a54-4af1-9428-7340e1c29ffe.png)
