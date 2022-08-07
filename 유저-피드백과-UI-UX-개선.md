@@ -21,12 +21,12 @@
 
 ### 🔄 개선 사항 - 카드 돋보기 기능 추가
 ![image](https://user-images.githubusercontent.com/105061868/183280911-682faa48-5bb8-470b-a78f-5dbb96a1aa5e.png)
-&nbsp
+&nbsp;
 ↓↓↓
 ![image](https://user-images.githubusercontent.com/105061868/183280917-27cc2194-7055-44fe-ad81-05e336ceb766.png)
 
 ### 🔄 개선 사항 - 스탯 아이콘 구분 색상 추가
 ![image](https://user-images.githubusercontent.com/105061868/183280948-cf6825da-d1f1-4526-bd5f-8918d98f512a.png)
-&nbsp
+&nbsp;
 ↓↓↓
 ![image](https://user-images.githubusercontent.com/105061868/183281001-68e0c23c-6a54-4af1-9428-7340e1c29ffe.png)
