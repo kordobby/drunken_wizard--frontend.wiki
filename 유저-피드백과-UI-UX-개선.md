@@ -9,6 +9,9 @@
 ### 🔄 개선 사항 - 인게임 화면구성 UI 변경
 ![image](https://user-images.githubusercontent.com/105061868/183280789-d42bb20f-74d3-432c-9d78-e97c8cbca4fd.png)
 
+&nbsp;
+&nbsp;
+&nbsp;
 
 ![image](https://user-images.githubusercontent.com/105061868/183280611-5c614a80-a151-4629-9c9c-6e5e375e57f4.png)
 
@@ -28,9 +31,9 @@
 ### 🔄 개선 사항 - 카드 돋보기 기능 추가
 ![image](https://user-images.githubusercontent.com/105061868/183280911-682faa48-5bb8-470b-a78f-5dbb96a1aa5e.png)
 
-
 &nbsp;
-
+&nbsp;
+&nbsp;
 
 ![image](https://user-images.githubusercontent.com/105061868/183280917-27cc2194-7055-44fe-ad81-05e336ceb766.png)
 
