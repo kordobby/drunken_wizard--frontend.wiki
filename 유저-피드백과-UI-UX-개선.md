@@ -54,7 +54,7 @@
 ## 📄 유저 피드백 – 버그 제보 📄
 
 ### 🔄 개선 사항 – 게임 종료 후 새 게임 시작 시 버그
-![image](https://user-images.githubusercontent.com/105061868/183281411-557aec2e-43d8-41c7-828d-0b8b1c47fb3b.png)
+![image](https://user-images.githubusercontent.com/105061868/183281463-2f1629f2-e347-4d6c-9c4e-0ab166f2bb87.png)
 
 
 &nbsp;
