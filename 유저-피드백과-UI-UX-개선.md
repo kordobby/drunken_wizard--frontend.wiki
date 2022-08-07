@@ -15,4 +15,8 @@
 
 ![image](https://user-images.githubusercontent.com/105061868/183280669-e8f7617e-3956-46fc-9530-fb3ecc747012.png)
 
-### 🔄 개선 사항 - 인게임 화면구성 UI 변경
+## 📑 2차 피드백 결과
+![image](https://user-images.githubusercontent.com/105061868/183280823-15b60f5f-3b4a-4be6-a1e9-7df5b2624333.png)
+
+
+### 🔄 개선 사항 - 카드 돋보기 기능 추가
