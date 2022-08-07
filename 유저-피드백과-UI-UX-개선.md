@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/105061868/183280611-5c614a80-a151-4629-9c9c-6e5e375e57f4.png)
 
-
+<center>↓↓↓</center>  
 
 ![image](https://user-images.githubusercontent.com/105061868/183280669-e8f7617e-3956-46fc-9530-fb3ecc747012.png)
 
@@ -32,7 +32,7 @@
 ![image](https://user-images.githubusercontent.com/105061868/183280911-682faa48-5bb8-470b-a78f-5dbb96a1aa5e.png)
 
 &nbsp;
-&nbsp;
+<center>↓↓↓</center>  
 &nbsp;
 
 ![image](https://user-images.githubusercontent.com/105061868/183280917-27cc2194-7055-44fe-ad81-05e336ceb766.png)
@@ -45,7 +45,7 @@
 ![image](https://user-images.githubusercontent.com/105061868/183280948-cf6825da-d1f1-4526-bd5f-8918d98f512a.png)
 
 
-&nbsp;
+<center>↓↓↓</center>  
 
 
 ![image](https://user-images.githubusercontent.com/105061868/183281001-68e0c23c-6a54-4af1-9428-7340e1c29ffe.png)
@@ -54,13 +54,13 @@
 &nbsp;
 &nbsp;
 
-## 📄 유저 피드백 – 버그 제보 📄
+## 📕 유저 피드백 – 버그 제보 📕
 
 ### 🔄 개선 사항 – 게임 종료 후 새 게임 시작 시 버그
 ![image](https://user-images.githubusercontent.com/105061868/183281463-2f1629f2-e347-4d6c-9c4e-0ab166f2bb87.png)
 
 
-&nbsp;
+<center>↓↓↓</center>  
 
 
 ![image](https://user-images.githubusercontent.com/105061868/183281423-35b284ac-ff45-4fde-b481-554366d31b72.png)
@@ -73,7 +73,7 @@
 ![image](https://user-images.githubusercontent.com/105061868/183281443-a8f75179-66dc-437c-b085-a4cfc76be05b.png)
 
 
-&nbsp;
+<center>↓↓↓</center>  
 
 
 ![image](https://user-images.githubusercontent.com/105061868/183281361-a331ab57-3a51-4446-8054-f43fb7067dc0.png)
