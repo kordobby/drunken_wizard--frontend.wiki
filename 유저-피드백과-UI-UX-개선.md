@@ -4,7 +4,8 @@
 
 ## 📑 1차 피드백 결과
 ![image](https://user-images.githubusercontent.com/105061868/183280785-d136dae1-ba1a-4400-801f-aa108b90eaaf.png)
-
+---
+&nbsp;
 ### 🔄 개선 사항 - 인게임 화면구성 UI 변경
 ![image](https://user-images.githubusercontent.com/105061868/183280789-d42bb20f-74d3-432c-9d78-e97c8cbca4fd.png)
 
@@ -15,10 +16,15 @@
 
 ![image](https://user-images.githubusercontent.com/105061868/183280669-e8f7617e-3956-46fc-9530-fb3ecc747012.png)
 
+&nbsp;
+&nbsp;
+&nbsp;
+
 ## 📑 2차 피드백 결과
 ![image](https://user-images.githubusercontent.com/105061868/183280823-15b60f5f-3b4a-4be6-a1e9-7df5b2624333.png)
 ![image](https://user-images.githubusercontent.com/105061868/183280898-68616d52-8ac2-4e24-8f70-7648485eda13.png)
-
+---
+&nbsp;
 ### 🔄 개선 사항 - 카드 돋보기 기능 추가
 ![image](https://user-images.githubusercontent.com/105061868/183280911-682faa48-5bb8-470b-a78f-5dbb96a1aa5e.png)
 
@@ -26,6 +32,10 @@
 ↓↓↓
 
 ![image](https://user-images.githubusercontent.com/105061868/183280917-27cc2194-7055-44fe-ad81-05e336ceb766.png)
+
+&nbsp;
+&nbsp;
+&nbsp;
 
 ### 🔄 개선 사항 - 스탯 아이콘 구분 색상 추가
 ![image](https://user-images.githubusercontent.com/105061868/183280948-cf6825da-d1f1-4526-bd5f-8918d98f512a.png)
