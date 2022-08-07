@@ -25,7 +25,7 @@
 ↓↓↓
 ![image](https://user-images.githubusercontent.com/105061868/183280917-27cc2194-7055-44fe-ad81-05e336ceb766.png)
 
-### 🔄 개선 사항 - 스탯 아이콘 구분 가능하도록 색상 추가
+### 🔄 개선 사항 - 스탯 아이콘 구분 색상 추가
 ![image](https://user-images.githubusercontent.com/105061868/183280948-cf6825da-d1f1-4526-bd5f-8918d98f512a.png)
 &nbsp
 ↓↓↓
