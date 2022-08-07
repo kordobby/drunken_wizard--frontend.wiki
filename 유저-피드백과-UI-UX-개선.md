@@ -3,12 +3,12 @@
 ![image](https://user-images.githubusercontent.com/105061868/183279770-36f72261-92aa-4f48-883c-cb4dc8f88cae.png)
 
 ## 📑 1차 피드백 결과
-![image](https://user-images.githubusercontent.com/105061868/183279846-ea088f3c-9ea3-4fb8-89a5-c60dcecf55af.png)
+![image](https://user-images.githubusercontent.com/105061868/183280785-d136dae1-ba1a-4400-801f-aa108b90eaaf.png)
 
 ### 🔄 개선 사항 - 인게임 화면구성 UI 변경
-![image](https://user-images.githubusercontent.com/105061868/183280755-034ad938-d614-45b0-af08-40412793d978.png)
+![image](https://user-images.githubusercontent.com/105061868/183280789-d42bb20f-74d3-432c-9d78-e97c8cbca4fd.png)
 
-조금 더 동적이고 유저 친화적으로 화면구성 UI 변경
+
 ![image](https://user-images.githubusercontent.com/105061868/183280611-5c614a80-a151-4629-9c9c-6e5e375e57f4.png)
 
 ↓↓↓
