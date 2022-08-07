@@ -54,24 +54,23 @@
 ## 📄 유저 피드백 – 버그 제보 📄
 
 ### 🔄 개선 사항 – 게임 종료 후 새 게임 시작 시 버그
-![image](https://user-images.githubusercontent.com/105061868/183281179-a498daa9-9fe6-4d32-8e82-3bce6709819d.png)
+![image](https://user-images.githubusercontent.com/105061868/183281369-6a38ebb3-1f42-4f0f-8ade-41854f558673.png)
 
 
 &nbsp;
 
 
-![image](https://user-images.githubusercontent.com/105061868/183281231-98374d23-0fe6-4b8c-abd2-d8da86b72583.png)
+![image](https://user-images.githubusercontent.com/105061868/183281377-de681dab-1044-4878-88d5-ae4c318f73cc.png)
 
 &nbsp;
 &nbsp;
 &nbsp;
 
 ### 🔄 개선 사항 – 인게임 버그
-![image](https://user-images.githubusercontent.com/105061868/183281301-722993ac-c6de-4374-b968-2d7cbd6b8c77.png)
+![image](https://user-images.githubusercontent.com/105061868/183281358-9412af7b-0dc6-43f1-bb6a-375a42e4136b.png)
 
 
 &nbsp;
 
 
-![image](https://user-images.githubusercontent.com/105061868/183281306-de429b75-4911-4643-b6dd-1492b5cc614d.png)
-
+![image](https://user-images.githubusercontent.com/105061868/183281361-a331ab57-3a51-4446-8054-f43fb7067dc0.png)
