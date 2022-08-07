@@ -4,7 +4,7 @@
 
 ## 📑 1차 피드백 결과
 ![image](https://user-images.githubusercontent.com/105061868/183280785-d136dae1-ba1a-4400-801f-aa108b90eaaf.png)
-
+---
 
 ### 🔄 개선 사항 - 인게임 화면구성 UI 변경
 ![image](https://user-images.githubusercontent.com/105061868/183280789-d42bb20f-74d3-432c-9d78-e97c8cbca4fd.png)
